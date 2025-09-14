@@ -58,7 +58,7 @@ const Hero = () => {
         Aspiring Machine Learning Engineer | Full Stack Developer | Dreamer
       </motion.p>
 
-      <motion.a
+{/*       <motion.a
         href="/assets/Aditya_Resume.pdf"
         download="Aditya_Resume.pdf"
         className="resume-btn"
@@ -66,7 +66,7 @@ const Hero = () => {
         whileTap={{ scale: 0.95 }}
       >
         📄 Download Resume
-      </motion.a>
+      </motion.a> */}
     </section>
   );
 };
