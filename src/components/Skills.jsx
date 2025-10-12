@@ -34,9 +34,9 @@ const skills = [
     level: 80,
   },
   {
-  name: 'Machine Learning',
-  icon: 'https://cdn-icons-png.flaticon.com/512/1048/1048947.png',
-  level: 80,
+    name: 'Machine Learning',
+    icon: 'https://www.flaticon.com/free-icon/brain_9240301?related_id=9240301&term=machine+learning',
+    level: 80,
   },
 ];
 
