@@ -35,7 +35,7 @@ const skills = [
   },
   {
     name: 'Machine Learning',
-    icon: 'https://www.flaticon.com/free-icon/brain_9240301?related_id=9240301&term=machine+learning',
+    icon: 'https://cdn-icons-png.flaticon.com/512/9240/9240301.png',
     level: 80,
   },
 ];
