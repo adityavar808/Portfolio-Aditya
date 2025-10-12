@@ -55,7 +55,7 @@ const Skills = () => {
 
   return (
     <section className="skills-section" id="skills" ref={sectionRef}>
-      <h2 className="skills-title">🚀 My Skills</h2>
+    <h2 className="skills-title">My Skill Set</h2>
       <div className="skills-grid">
         {skills.map((skill, index) => (
           <div key={index} className="skill-card">
