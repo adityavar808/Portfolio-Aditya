@@ -31,7 +31,7 @@ const Navbar = () => {
 
   return (
     <header className="nav-container">
-      <div className="nav-logo">Aditya ⚡</div>
+      <div className="nav-logo">Aditya Varshney</div>
 
       <div className={`nav-toggle ${isOpen ? 'open' : ''}`} onClick={() => setIsOpen(!isOpen)}>
         <span></span><span></span><span></span>
